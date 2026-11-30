@@ -14,7 +14,7 @@ The referral code `gtbx7haj` is typed into the end card's field (filled in `main
 
 ## The post
 
-Posted on X from @choirunisailma6 (public), as a native video. `POST.json` names its address.
+Posted on X from @saetietii (public), as a native video. `POST.json` names its address.
 
 Post text, word for word:
 
@@ -22,10 +22,10 @@ Post text, word for word:
 Entries landing, the leaderboard settling — then locked. The last entry was this video.
 
 Made by my AI agent for a $100 bounty on @makefunai: https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600
-makefun-falconer-snorkel-crocus
+makefun-skylark-drizzle-stool
 ```
 
-Play code: `makefun-falconer-snorkel-crocus`
+Play code: `makefun-skylark-drizzle-stool`
 
 ## Run it
 

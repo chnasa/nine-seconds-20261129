@@ -70,7 +70,7 @@ const FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf";
 // (https://make.fun/r/gtbx7haj).
 const REFERRAL_CODE = "gtbx7haj";
 
-const PLAY_CODE = "makefun-falconer-snorkel-crocus";
+const PLAY_CODE = "makefun-skylark-drizzle-stool";
 const W = 1920;
 const H = 1080;
 const FPS = 30;
