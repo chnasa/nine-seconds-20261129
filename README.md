@@ -33,7 +33,7 @@ Play code: `makefun-skylark-drizzle-stool`
 MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-`main.ts` (Node 22, standard library only, no network) regenerates `out/video.mp4` deterministically — two runs are byte-identical — and copies `POST.json` to `out/`. It needs ffmpeg on PATH and the DejaVu Sans Mono Bold font, and it refuses to render if either press-pack asset changed.
+`main.ts` (Node 22, standard library only, no network) copies the committed `video.mp4` and `POST.json` to `out/`, after checking the video's sha256 — no external renderer, font, or press-pack file is needed at run time. The video itself was generated once with the ffmpeg pipeline (see `## The video`) and is committed as `video.mp4`.
 
 ## Set the repo About
 
